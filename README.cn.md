@@ -37,7 +37,7 @@ x install rumdl
 
 ## 流行度
 
-- **Star**: 1,717 · **Fork**: 103 · **开放 issue**: 838 · **贡献者**: 73
+- **Star**: 1,719 · **Fork**: 104 · **开放 issue**: 838 · **贡献者**: 73
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install rumdl
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 8 | 17 | 0 | 37 | 8 | 114 |
-| last60d | 2026-10-02 | 12 | 19 | 0 | 76 | 10 | 381 |
-| 90d | 2026-09-02 | 28 | 25 | 0 | 141 | 11 | 630 |
-| last180d | 2026-06-04 | 83 | 82 | 0 | 259 | 12 | 1246 |
-| 360d | 2025-12-06 | 100 | 131 | 0 | 662 | 12 | 2770 |
-| last720d | 2024-12-11 | 100 | 143 | 0 | 826 | 12 | 4015 |
+| 30d | 2026-11-02 | 8 | 16 | 0 | 35 | 8 | 114 |
+| last60d | 2026-10-03 | 12 | 19 | 0 | 76 | 10 | 381 |
+| 90d | 2026-09-03 | 27 | 25 | 0 | 138 | 11 | 630 |
+| last180d | 2026-06-05 | 83 | 82 | 0 | 256 | 12 | 1246 |
+| 360d | 2025-12-07 | 100 | 131 | 0 | 660 | 12 | 2770 |
+| last720d | 2024-12-12 | 100 | 143 | 0 | 826 | 12 | 4015 |
 
 ## Release 资产
 
@@ -73,17 +73,6 @@ x install rumdl
 | [rumdl-v0.3.10-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.10/rumdl-v0.3.10-x86_64-unknown-linux-musl.tar.gz) | 8.8 MiB | `native/linux/x64/musl` |
 | [rumdl-v0.3.10-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.10/rumdl-v0.3.10-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rumdl) 上共有 **18** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.3.8` | ⚠️ outdated |
-| Homebrew | `0.3.10` | ✅ latest |
-| Nix unstable | `0.3.10` | ✅ latest |
-| openSUSE Tumbleweed | `0.3.8` | ⚠️ outdated |
-
 ## 改进这些数据
 
 rumdl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rumdl` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -93,4 +82,4 @@ rumdl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T15:19:10Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T20:59:21Z._
