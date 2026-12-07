@@ -32,27 +32,27 @@ Total: **514,034** lines of code across **980** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.3.11` (2026-12-05)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,721 · **Forks**: 105 · **Open issues**: 850 · **Contributors**: 73
+- **Stars**: 1,722 · **Forks**: 106 · **Open issues**: 850 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 403 · **Merged PRs**: 143 · **Open PRs**: 1 · **Closed issues**: 836 · **Open issues**: 14 · **Commits**: 4034
+- **Releases**: 403 · **Merged PRs**: 143 · **Open PRs**: 2 · **Closed issues**: 836 · **Open issues**: 14 · **Commits**: 4036
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 9 | 15 | 1 | 43 | 11 | 0 |
-| last60d | 2026-10-07 | 13 | 19 | 1 | 84 | 11 | 0 |
-| 90d | 2026-09-07 | 24 | 23 | 1 | 139 | 13 | 0 |
-| last180d | 2026-06-09 | 81 | 79 | 1 | 265 | 14 | 0 |
-| 360d | 2025-12-11 | 100 | 131 | 1 | 661 | 14 | 0 |
-| last720d | 2024-12-16 | 100 | 143 | 1 | 836 | 14 | 4034 |
+| 30d | 2026-11-07 | 9 | 15 | 2 | 42 | 10 | 100 |
+| last60d | 2026-10-08 | 13 | 19 | 2 | 83 | 11 | 319 |
+| 90d | 2026-09-08 | 23 | 22 | 2 | 138 | 13 | 610 |
+| last180d | 2026-06-10 | 81 | 79 | 2 | 265 | 14 | 1221 |
+| 360d | 2025-12-12 | 100 | 131 | 2 | 660 | 14 | 2748 |
+| last720d | 2024-12-17 | 100 | 143 | 2 | 836 | 14 | 4036 |
 
 ## Release assets
 
@@ -73,6 +73,17 @@ Total: **514,034** lines of code across **980** files in the top 5 languages.
 | [rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz) | 8.8 MiB | `native/linux/x64/musl` |
 | [rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/rumdl). **4** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.3.8` | ⚠️ outdated |
+| Homebrew | `0.3.11` | ✅ latest |
+| Nix unstable | `0.3.10` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.3.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rumdl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +93,4 @@ Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T06:49:07Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T07:19:50Z._
