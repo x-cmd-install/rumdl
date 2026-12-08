@@ -14,13 +14,13 @@ x install rumdl
 
 ## Code insight
 
-Total: **514,034** lines of code across **980** files in the top 5 languages.
+Total: **514,760** lines of code across **980** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 484,586 | 41,200 | 59,891 | 922 |
+| Rust | 485,302 | 41,197 | 59,925 | 922 |
 | Yaml | 9,317 | 36 | 4 | 2 |
-| Json | 7,442 | 0 | 0 | 14 |
+| Json | 7,452 | 0 | 0 | 14 |
 | Python | 5,259 | 204 | 899 | 33 |
 | Svg | 2,579 | 55 | 11 | 9 |
 
@@ -31,58 +31,47 @@ Total: **514,034** lines of code across **980** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.3.11` (2026-12-05)
-- **Last commit**: 2026-12-06
+- **Latest**: `v0.4.0` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,722 · **Forks**: 106 · **Open issues**: 850 · **Contributors**: 73
+- **Stars**: 1,728 · **Forks**: 106 · **Open issues**: 854 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 403 · **Merged PRs**: 143 · **Open PRs**: 2 · **Closed issues**: 836 · **Open issues**: 14 · **Commits**: 4036
+- **Releases**: 404 · **Merged PRs**: 145 · **Open PRs**: 1 · **Closed issues**: 836 · **Open issues**: 18 · **Commits**: 4051
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 9 | 15 | 2 | 42 | 10 | 100 |
-| last60d | 2026-10-08 | 13 | 19 | 2 | 83 | 11 | 319 |
-| 90d | 2026-09-08 | 23 | 22 | 2 | 138 | 13 | 610 |
-| last180d | 2026-06-10 | 81 | 79 | 2 | 265 | 14 | 1221 |
-| 360d | 2025-12-12 | 100 | 131 | 2 | 660 | 14 | 2748 |
-| last720d | 2024-12-17 | 100 | 143 | 2 | 836 | 14 | 4036 |
+| 30d | 2026-11-08 | 10 | 17 | 1 | 42 | 14 | 113 |
+| last60d | 2026-10-09 | 14 | 21 | 1 | 81 | 15 | 332 |
+| 90d | 2026-09-09 | 23 | 23 | 1 | 133 | 17 | 623 |
+| last180d | 2026-06-11 | 80 | 81 | 1 | 261 | 18 | 1234 |
+| 360d | 2025-12-13 | 100 | 133 | 1 | 660 | 18 | 2761 |
+| last720d | 2024-12-18 | 100 | 145 | 1 | 836 | 18 | 4051 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rumdl-v0.3.11-aarch64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-apple-darwin.tar.gz) | 7.8 MiB | `native/darwin/arm64` |
-| [rumdl-v0.3.11-aarch64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/arm64` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz) | 8.1 MiB | `native/linux/arm64/glibc` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/arm64/glibc` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz) | 8.1 MiB | `native/linux/arm64/musl` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/arm64/musl` |
-| [rumdl-v0.3.11-x86_64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-apple-darwin.tar.gz) | 8.5 MiB | `native/darwin/x64` |
-| [rumdl-v0.3.11-x86_64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/x64` |
-| [rumdl-v0.3.11-x86_64-pc-windows-msvc.zip](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-pc-windows-msvc.zip) | 9.0 MiB | `native/win/x64` |
-| [rumdl-v0.3.11-x86_64-pc-windows-msvc.zip.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-pc-windows-msvc.zip.sha256) | 66 B | `native/win/x64` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz) | 8.9 MiB | `native/linux/x64/glibc` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/x64/glibc` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz) | 8.8 MiB | `native/linux/x64/musl` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
-
-## Distribution status
-
-Reported by **18** distros on [repology.org](https://repology.org/project/rumdl). **4** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.3.8` | ⚠️ outdated |
-| Homebrew | `0.3.11` | ✅ latest |
-| Nix unstable | `0.3.10` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.3.8` | ⚠️ outdated |
+| [rumdl-v0.4.0-aarch64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-apple-darwin.tar.gz) | 8.0 MiB | `native/darwin/arm64` |
+| [rumdl-v0.4.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/arm64` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz) | 8.3 MiB | `native/linux/arm64/glibc` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/arm64/glibc` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz) | 8.3 MiB | `native/linux/arm64/musl` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/arm64/musl` |
+| [rumdl-v0.4.0-x86_64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-apple-darwin.tar.gz) | 8.7 MiB | `native/darwin/x64` |
+| [rumdl-v0.4.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-apple-darwin.tar.gz.sha256) | 106 B | `native/darwin/x64` |
+| [rumdl-v0.4.0-x86_64-pc-windows-msvc.zip](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-pc-windows-msvc.zip) | 9.2 MiB | `native/win/x64` |
+| [rumdl-v0.4.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-pc-windows-msvc.zip.sha256) | 66 B | `native/win/x64` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz) | 9.1 MiB | `native/linux/x64/glibc` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256) | 111 B | `native/linux/x64/glibc` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz) | 9.1 MiB | `native/linux/x64/musl` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 112 B | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -93,4 +82,4 @@ Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T07:19:50Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:30:51Z._

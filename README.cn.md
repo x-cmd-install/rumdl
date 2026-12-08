@@ -14,13 +14,13 @@ x install rumdl
 
 ## 代码洞察
 
-合计: **514,034** 行代码（覆盖前 5 种语言、共 **980** 个文件）。
+合计: **514,760** 行代码（覆盖前 5 种语言、共 **980** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 484,586 | 41,200 | 59,891 | 922 |
+| Rust | 485,302 | 41,197 | 59,925 | 922 |
 | Yaml | 9,317 | 36 | 4 | 2 |
-| Json | 7,442 | 0 | 0 | 14 |
+| Json | 7,452 | 0 | 0 | 14 |
 | Python | 5,259 | 204 | 899 | 33 |
 | Svg | 2,579 | 55 | 11 | 9 |
 
@@ -31,58 +31,47 @@ x install rumdl
 
 ## 发布
 
-- **最新版本**: `v0.3.11` (2026-12-05)
-- **最近提交**: 2026-12-06
+- **最新版本**: `v0.4.0` (2026-12-08)
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 1,722 · **Fork**: 106 · **开放 issue**: 850 · **贡献者**: 73
+- **Star**: 1,728 · **Fork**: 106 · **开放 issue**: 854 · **贡献者**: 75
 
 ## 累计统计
 
-- **发布数**: 403 · **已合并 PR**: 143 · **开放 PR**: 2 · **已关闭 issue**: 836 · **开放 issue**: 14 · **提交数**: 4036
+- **发布数**: 404 · **已合并 PR**: 145 · **开放 PR**: 1 · **已关闭 issue**: 836 · **开放 issue**: 18 · **提交数**: 4051
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 9 | 15 | 2 | 42 | 10 | 100 |
-| last60d | 2026-10-08 | 13 | 19 | 2 | 83 | 11 | 319 |
-| 90d | 2026-09-08 | 23 | 22 | 2 | 138 | 13 | 610 |
-| last180d | 2026-06-10 | 81 | 79 | 2 | 265 | 14 | 1221 |
-| 360d | 2025-12-12 | 100 | 131 | 2 | 660 | 14 | 2748 |
-| last720d | 2024-12-17 | 100 | 143 | 2 | 836 | 14 | 4036 |
+| 30d | 2026-11-08 | 10 | 17 | 1 | 42 | 14 | 113 |
+| last60d | 2026-10-09 | 14 | 21 | 1 | 81 | 15 | 332 |
+| 90d | 2026-09-09 | 23 | 23 | 1 | 133 | 17 | 623 |
+| last180d | 2026-06-11 | 80 | 81 | 1 | 261 | 18 | 1234 |
+| 360d | 2025-12-13 | 100 | 133 | 1 | 660 | 18 | 2761 |
+| last720d | 2024-12-18 | 100 | 145 | 1 | 836 | 18 | 4051 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [rumdl-v0.3.11-aarch64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-apple-darwin.tar.gz) | 7.8 MiB | `native/darwin/arm64` |
-| [rumdl-v0.3.11-aarch64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-apple-darwin.tar.gz.sha256) | 108 B | `native/darwin/arm64` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz) | 8.1 MiB | `native/linux/arm64/glibc` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-gnu.tar.gz.sha256) | 113 B | `native/linux/arm64/glibc` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz) | 8.1 MiB | `native/linux/arm64/musl` |
-| [rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-aarch64-unknown-linux-musl.tar.gz.sha256) | 114 B | `native/linux/arm64/musl` |
-| [rumdl-v0.3.11-x86_64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-apple-darwin.tar.gz) | 8.5 MiB | `native/darwin/x64` |
-| [rumdl-v0.3.11-x86_64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/x64` |
-| [rumdl-v0.3.11-x86_64-pc-windows-msvc.zip](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-pc-windows-msvc.zip) | 9.0 MiB | `native/win/x64` |
-| [rumdl-v0.3.11-x86_64-pc-windows-msvc.zip.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-pc-windows-msvc.zip.sha256) | 66 B | `native/win/x64` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz) | 8.9 MiB | `native/linux/x64/glibc` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/x64/glibc` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz) | 8.8 MiB | `native/linux/x64/musl` |
-| [rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.3.11/rumdl-v0.3.11-x86_64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/x64/musl` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rumdl) 上共有 **18** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.3.8` | ⚠️ outdated |
-| Homebrew | `0.3.11` | ✅ latest |
-| Nix unstable | `0.3.10` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.3.8` | ⚠️ outdated |
+| [rumdl-v0.4.0-aarch64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-apple-darwin.tar.gz) | 8.0 MiB | `native/darwin/arm64` |
+| [rumdl-v0.4.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/arm64` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz) | 8.3 MiB | `native/linux/arm64/glibc` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/arm64/glibc` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz) | 8.3 MiB | `native/linux/arm64/musl` |
+| [rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-aarch64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/arm64/musl` |
+| [rumdl-v0.4.0-x86_64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-apple-darwin.tar.gz) | 8.7 MiB | `native/darwin/x64` |
+| [rumdl-v0.4.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-apple-darwin.tar.gz.sha256) | 106 B | `native/darwin/x64` |
+| [rumdl-v0.4.0-x86_64-pc-windows-msvc.zip](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-pc-windows-msvc.zip) | 9.2 MiB | `native/win/x64` |
+| [rumdl-v0.4.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-pc-windows-msvc.zip.sha256) | 66 B | `native/win/x64` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz) | 9.1 MiB | `native/linux/x64/glibc` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256) | 111 B | `native/linux/x64/glibc` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz) | 9.1 MiB | `native/linux/x64/musl` |
+| [rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.0/rumdl-v0.4.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 112 B | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -93,4 +82,4 @@ rumdl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T07:19:51Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:30:52Z._
