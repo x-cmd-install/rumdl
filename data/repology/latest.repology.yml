@@ -207,9 +207,9 @@
 - repo: wikidata
   srcname: Q138325607
   visiblename: rumdl
-  version: 0.3.11
+  version: 0.4.1
   origversion: null
-  status: outdated
+  status: newest
   summary: linter and formatter for Markdown
   licenses:
     - MIT License
