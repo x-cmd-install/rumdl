@@ -14,11 +14,11 @@ x install rumdl
 
 ## Code insight
 
-Total: **525,986** lines of code across **996** files in the top 5 languages.
+Total: **527,202** lines of code across **996** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 496,390 | 41,861 | 60,609 | 937 |
+| Rust | 497,606 | 41,856 | 60,664 | 937 |
 | Yaml | 9,317 | 36 | 4 | 2 |
 | Json | 7,503 | 0 | 0 | 14 |
 | Python | 5,327 | 204 | 911 | 34 |
@@ -32,27 +32,27 @@ Total: **525,986** lines of code across **996** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.2` (2026-12-11)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,743 · **Forks**: 106 · **Open issues**: 860 · **Contributors**: 78
+- **Stars**: 1,746 · **Forks**: 105 · **Open issues**: 861 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 406 · **Merged PRs**: 157 · **Open PRs**: 6 · **Closed issues**: 851 · **Open issues**: 9 · **Commits**: 4125
+- **Releases**: 406 · **Merged PRs**: 168 · **Open PRs**: 5 · **Closed issues**: 851 · **Open issues**: 10 · **Commits**: 4144
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 10 | 24 | 6 | 42 | 8 | 155 |
-| last60d | 2026-10-14 | 15 | 32 | 6 | 72 | 9 | 269 |
-| 90d | 2026-09-14 | 21 | 34 | 6 | 143 | 9 | 653 |
-| last180d | 2026-06-16 | 77 | 93 | 6 | 268 | 9 | 1285 |
-| 360d | 2025-12-18 | 100 | 144 | 6 | 669 | 9 | 2749 |
-| last720d | 2024-12-23 | 100 | 157 | 6 | 851 | 9 | 4125 |
+| 30d | 2026-11-14 | 10 | 35 | 5 | 40 | 9 | 174 |
+| last60d | 2026-10-15 | 15 | 43 | 5 | 71 | 10 | 288 |
+| 90d | 2026-09-15 | 21 | 45 | 5 | 143 | 10 | 672 |
+| last180d | 2026-06-17 | 76 | 104 | 5 | 267 | 10 | 1304 |
+| 360d | 2025-12-19 | 100 | 155 | 5 | 663 | 10 | 2768 |
+| last720d | 2024-12-24 | 100 | 168 | 5 | 851 | 10 | 4144 |
 
 ## Release assets
 
@@ -73,6 +73,17 @@ Total: **525,986** lines of code across **996** files in the top 5 languages.
 | [rumdl-v0.4.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.2/rumdl-v0.4.2-x86_64-unknown-linux-musl.tar.gz) | 9.1 MiB | `native/linux/x64/musl` |
 | [rumdl-v0.4.2-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.2/rumdl-v0.4.2-x86_64-unknown-linux-musl.tar.gz.sha256) | 112 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/rumdl). **5** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.4.2` | ✅ latest |
+| Homebrew | `0.4.2` | ✅ latest |
+| Nix unstable | `0.3.10` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.3.11` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rumdl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +93,4 @@ Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T12:43:20Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:24:20Z._
