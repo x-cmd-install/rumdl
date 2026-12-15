@@ -1,43 +1,3 @@
-- repo: pkgsrc_current
-  srcname: textproc/rumdl
-  binname: rumdl
-  visiblename: textproc/rumdl
-  version: 0.4.1
-  origversion: null
-  status: outdated
-  summary: Markdown Linter
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - textproc
-- repo: tur
-  srcname: rumdl
-  binname: rumdl
-  visiblename: rumdl
-  version: 0.4.2
-  origversion: null
-  status: newest
-  summary: Markdown Linter and Formatter written in Rust
-  maintainers:
-    - termux-user-repository@github
-- repo: wikidata
-  srcname: Q138325607
-  visiblename: rumdl
-  version: 0.4.1
-  origversion: null
-  status: outdated
-  summary: linter and formatter for Markdown
-  licenses:
-    - MIT License
-- repo: scoop
-  subrepo: main
-  binname: rumdl
-  visiblename: rumdl
-  version: 0.4.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: alt_p11
   srcname: rumdl
   binnames:
@@ -162,9 +122,9 @@
 - repo: nix_unstable
   srcname: rumdl
   visiblename: rumdl
-  version: 0.3.10
+  version: 0.4.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Markdown linter and formatter
   maintainers:
     - kachick1@gmail.com
@@ -213,3 +173,43 @@
     - pkgsrc-users@netbsd.org
   categories:
     - textproc
+- repo: pkgsrc_current
+  srcname: textproc/rumdl
+  binname: rumdl
+  visiblename: textproc/rumdl
+  version: 0.4.1
+  origversion: null
+  status: outdated
+  summary: Markdown Linter
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - textproc
+- repo: scoop
+  subrepo: main
+  binname: rumdl
+  visiblename: rumdl
+  version: 0.4.2
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: tur
+  srcname: rumdl
+  binname: rumdl
+  visiblename: rumdl
+  version: 0.4.2
+  origversion: null
+  status: newest
+  summary: Markdown Linter and Formatter written in Rust
+  maintainers:
+    - termux-user-repository@github
+- repo: wikidata
+  srcname: Q138325607
+  visiblename: rumdl
+  version: 0.4.1
+  origversion: null
+  status: outdated
+  summary: linter and formatter for Markdown
+  licenses:
+    - MIT License
