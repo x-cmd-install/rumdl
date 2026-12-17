@@ -14,11 +14,11 @@ x install rumdl
 
 ## Code insight
 
-Total: **531,181** lines of code across **998** files in the top 5 languages.
+Total: **540,595** lines of code across **1000** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 501,585 | 41,854 | 60,744 | 939 |
+| Rust | 510,999 | 42,175 | 61,178 | 941 |
 | Yaml | 9,317 | 36 | 4 | 2 |
 | Json | 7,503 | 0 | 0 | 14 |
 | Python | 5,327 | 204 | 911 | 34 |
@@ -37,22 +37,22 @@ Total: **531,181** lines of code across **998** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,753 · **Forks**: 107 · **Open issues**: 870 · **Contributors**: 78
+- **Stars**: 1,754 · **Forks**: 107 · **Open issues**: 871 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 406 · **Merged PRs**: 168 · **Open PRs**: 10 · **Closed issues**: 851 · **Open issues**: 19 · **Commits**: 4161
+- **Releases**: 406 · **Merged PRs**: 168 · **Open PRs**: 10 · **Closed issues**: 851 · **Open issues**: 20 · **Commits**: 4164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 10 | 33 | 10 | 39 | 18 | 191 |
-| last60d | 2026-10-17 | 15 | 43 | 10 | 69 | 19 | 305 |
-| 90d | 2026-09-17 | 21 | 45 | 10 | 132 | 19 | 689 |
-| last180d | 2026-06-19 | 75 | 104 | 10 | 261 | 19 | 1321 |
-| 360d | 2025-12-21 | 100 | 155 | 10 | 659 | 19 | 2785 |
-| last720d | 2024-12-26 | 100 | 168 | 10 | 851 | 19 | 4161 |
+| 30d | 2026-11-17 | 10 | 31 | 10 | 39 | 19 | 194 |
+| last60d | 2026-10-18 | 14 | 43 | 10 | 69 | 20 | 308 |
+| 90d | 2026-09-18 | 21 | 45 | 10 | 121 | 20 | 692 |
+| last180d | 2026-06-20 | 74 | 104 | 10 | 261 | 20 | 1324 |
+| 360d | 2025-12-22 | 100 | 155 | 10 | 652 | 20 | 2788 |
+| last720d | 2024-12-27 | 100 | 168 | 10 | 851 | 20 | 4164 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:31:06Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:22:42Z._
