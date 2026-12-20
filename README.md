@@ -37,7 +37,7 @@ Total: **542,948** lines of code across **1003** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,762 · **Forks**: 108 · **Open issues**: 872 · **Contributors**: 80
+- **Stars**: 1,765 · **Forks**: 108 · **Open issues**: 872 · **Contributors**: 80
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **542,948** lines of code across **1003** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 9 | 38 | 5 | 42 | 16 | 212 |
-| last60d | 2026-10-20 | 14 | 49 | 5 | 70 | 17 | 326 |
-| 90d | 2026-09-20 | 20 | 52 | 5 | 124 | 17 | 710 |
-| last180d | 2026-06-22 | 74 | 111 | 5 | 265 | 17 | 1342 |
-| 360d | 2025-12-24 | 100 | 162 | 5 | 652 | 17 | 2806 |
-| last720d | 2024-12-29 | 100 | 175 | 5 | 855 | 17 | 4182 |
+| 30d | 2026-11-20 | 9 | 38 | 5 | 41 | 16 | 212 |
+| last60d | 2026-10-21 | 14 | 49 | 5 | 69 | 17 | 326 |
+| 90d | 2026-09-21 | 19 | 52 | 5 | 122 | 17 | 710 |
+| last180d | 2026-06-23 | 74 | 111 | 5 | 261 | 17 | 1342 |
+| 360d | 2025-12-25 | 100 | 159 | 5 | 648 | 17 | 2806 |
+| last720d | 2024-12-30 | 100 | 175 | 5 | 855 | 17 | 4182 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:38:08Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:26:40Z._
