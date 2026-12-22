@@ -35,8 +35,8 @@
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.2
-  origversion: 0.4.2-1
+  version: 0.4.3
+  origversion: 0.4.3-1
   status: newest
   summary: Markdown Linter and Formatter written in Rust
   licenses:
@@ -44,7 +44,7 @@
 - repo: homebrew
   srcname: rumdl
   visiblename: rumdl
-  version: 0.4.2
+  version: 0.4.3
   origversion: null
   status: newest
   summary: Markdown Linter and Formatter written in Rust
@@ -53,8 +53,8 @@
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.2.78
-  origversion: 0.2.78-1
+  version: 0.4.2
+  origversion: 0.4.2-1
   status: outdated
   summary: Markdown Linter and Formatter written in Rust
   licenses:
@@ -64,8 +64,8 @@
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.3.8
-  origversion: 0.3.8-1
+  version: 0.4.2
+  origversion: 0.4.2-1
   status: outdated
   summary: Markdown Linter and Formatter written in Rust
   licenses:
@@ -75,8 +75,8 @@
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.2
-  origversion: 0.4.2-1
+  version: 0.4.3
+  origversion: 0.4.3-1
   status: newest
   summary: Markdown Linter and Formatter written in Rust
   licenses:
@@ -124,7 +124,7 @@
   visiblename: rumdl
   version: 0.4.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Markdown linter and formatter
   maintainers:
     - kachick1@gmail.com
@@ -141,8 +141,8 @@
     - rumdl-debuginfo
     - rumdl-debugsource
   visiblename: rumdl
-  version: 0.3.11
-  origversion: 0.3.11-1.1
+  version: 0.4.2
+  origversion: 0.4.2-1.1
   status: outdated
   summary: Markdown Linter written in Rust
   licenses:
@@ -177,7 +177,7 @@
   srcname: textproc/rumdl
   binname: rumdl
   visiblename: textproc/rumdl
-  version: 0.4.1
+  version: 0.4.2
   origversion: null
   status: outdated
   summary: Markdown Linter
@@ -189,7 +189,7 @@
   subrepo: main
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.2
+  version: 0.4.3
   origversion: null
   status: newest
   licenses:
@@ -198,7 +198,7 @@
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.2
+  version: 0.4.3
   origversion: null
   status: newest
   summary: Markdown Linter and Formatter written in Rust
