@@ -14,13 +14,13 @@ x install rumdl
 
 ## Code insight
 
-Total: **569,774** lines of code across **1025** files in the top 5 languages.
+Total: **571,386** lines of code across **1025** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 538,257 | 46,157 | 62,895 | 963 |
+| Rust | 539,867 | 46,216 | 62,978 | 963 |
 | Yaml | 9,317 | 36 | 4 | 2 |
-| Json | 8,607 | 0 | 0 | 14 |
+| Json | 8,609 | 0 | 0 | 14 |
 | Python | 5,732 | 218 | 980 | 37 |
 | Svg | 2,579 | 55 | 11 | 9 |
 
@@ -32,27 +32,27 @@ Total: **569,774** lines of code across **1025** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.4` (2026-12-23)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,785 · **Forks**: 120 · **Open issues**: 893 · **Contributors**: 85
+- **Stars**: 1,786 · **Forks**: 122 · **Open issues**: 893 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 408 · **Merged PRs**: 187 · **Open PRs**: 6 · **Closed issues**: 868 · **Open issues**: 25 · **Commits**: 4288
+- **Releases**: 408 · **Merged PRs**: 192 · **Open PRs**: 6 · **Closed issues**: 869 · **Open issues**: 24 · **Commits**: 4298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 9 | 46 | 6 | 40 | 24 | 262 |
-| last60d | 2026-10-28 | 15 | 61 | 6 | 78 | 25 | 385 |
-| 90d | 2026-09-28 | 19 | 63 | 6 | 125 | 25 | 650 |
-| last180d | 2026-06-30 | 70 | 108 | 6 | 269 | 25 | 1371 |
-| 360d | 2026-01-01 | 100 | 169 | 6 | 647 | 25 | 2795 |
-| last720d | 2025-01-06 | 100 | 187 | 6 | 868 | 25 | 4288 |
+| 30d | 2026-11-28 | 8 | 51 | 6 | 41 | 23 | 0 |
+| last60d | 2026-10-29 | 14 | 66 | 6 | 79 | 24 | 0 |
+| 90d | 2026-09-29 | 19 | 68 | 6 | 124 | 24 | 0 |
+| last180d | 2026-07-01 | 69 | 113 | 6 | 270 | 24 | 0 |
+| 360d | 2026-01-02 | 100 | 174 | 6 | 648 | 24 | 0 |
+| last720d | 2025-01-07 | 100 | 192 | 6 | 869 | 24 | 4298 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:04:51Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T05:38:30Z._
