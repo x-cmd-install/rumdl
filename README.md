@@ -14,14 +14,14 @@ x install rumdl
 
 ## Code insight
 
-Total: **574,600** lines of code across **1030** files in the top 5 languages.
+Total: **579,274** lines of code across **1035** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 542,928 | 46,349 | 63,259 | 967 |
+| Rust | 547,390 | 46,453 | 63,412 | 970 |
 | Yaml | 9,317 | 36 | 4 | 2 |
 | Json | 8,609 | 0 | 0 | 14 |
-| Python | 5,877 | 221 | 1,002 | 38 |
+| Python | 6,070 | 227 | 1,046 | 40 |
 | Svg | 2,579 | 55 | 11 | 9 |
 
 ## Source
@@ -31,47 +31,47 @@ Total: **574,600** lines of code across **1030** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.4.4` (2026-12-23)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.4.5` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,787 · **Forks**: 125 · **Open issues**: 893 · **Contributors**: 92
+- **Stars**: 1,787 · **Forks**: 126 · **Open issues**: 896 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 408 · **Merged PRs**: 201 · **Open PRs**: 5 · **Closed issues**: 869 · **Open issues**: 24 · **Commits**: 4331
+- **Releases**: 409 · **Merged PRs**: 208 · **Open PRs**: 8 · **Closed issues**: 869 · **Open issues**: 27 · **Commits**: 4360
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 7 | 59 | 5 | 34 | 23 | 305 |
-| last60d | 2026-10-30 | 14 | 75 | 5 | 77 | 24 | 428 |
-| 90d | 2026-09-30 | 18 | 77 | 5 | 117 | 24 | 693 |
-| last180d | 2026-07-02 | 69 | 120 | 5 | 270 | 24 | 1414 |
-| 360d | 2026-01-03 | 100 | 182 | 5 | 645 | 24 | 2838 |
-| last720d | 2025-01-08 | 100 | 201 | 5 | 869 | 24 | 4331 |
+| 30d | 2026-11-30 | 7 | 65 | 8 | 33 | 26 | 0 |
+| last60d | 2026-10-31 | 15 | 82 | 8 | 76 | 27 | 0 |
+| 90d | 2026-10-01 | 19 | 84 | 8 | 117 | 27 | 0 |
+| last180d | 2026-07-03 | 70 | 127 | 8 | 269 | 27 | 0 |
+| 360d | 2026-01-04 | 100 | 189 | 8 | 644 | 27 | 0 |
+| last720d | 2025-01-09 | 100 | 208 | 8 | 869 | 27 | 4360 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rumdl-v0.4.4-aarch64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-apple-darwin.tar.gz) | 8.9 MiB | `native/darwin/arm64` |
-| [rumdl-v0.4.4-aarch64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/arm64` |
-| [rumdl-v0.4.4-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-gnu.tar.gz) | 9.2 MiB | `native/linux/arm64/glibc` |
-| [rumdl-v0.4.4-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/arm64/glibc` |
-| [rumdl-v0.4.4-aarch64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-musl.tar.gz) | 9.2 MiB | `native/linux/arm64/musl` |
-| [rumdl-v0.4.4-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-aarch64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/arm64/musl` |
-| [rumdl-v0.4.4-x86_64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-apple-darwin.tar.gz) | 9.7 MiB | `native/darwin/x64` |
-| [rumdl-v0.4.4-x86_64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-apple-darwin.tar.gz.sha256) | 106 B | `native/darwin/x64` |
-| [rumdl-v0.4.4-x86_64-pc-windows-msvc.zip](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-pc-windows-msvc.zip) | 10.3 MiB | `native/win/x64` |
-| [rumdl-v0.4.4-x86_64-pc-windows-msvc.zip.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-pc-windows-msvc.zip.sha256) | 66 B | `native/win/x64` |
-| [rumdl-v0.4.4-x86_64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-gnu.tar.gz) | 10.1 MiB | `native/linux/x64/glibc` |
-| [rumdl-v0.4.4-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-gnu.tar.gz.sha256) | 111 B | `native/linux/x64/glibc` |
-| [rumdl-v0.4.4-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-musl.tar.gz) | 10.1 MiB | `native/linux/x64/musl` |
-| [rumdl-v0.4.4-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.4/rumdl-v0.4.4-x86_64-unknown-linux-musl.tar.gz.sha256) | 112 B | `native/linux/x64/musl` |
+| [rumdl-v0.4.5-aarch64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-apple-darwin.tar.gz) | 9.4 MiB | `native/darwin/arm64` |
+| [rumdl-v0.4.5-aarch64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-apple-darwin.tar.gz.sha256) | 107 B | `native/darwin/arm64` |
+| [rumdl-v0.4.5-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-unknown-linux-gnu.tar.gz) | 9.8 MiB | `native/linux/arm64/glibc` |
+| [rumdl-v0.4.5-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-unknown-linux-gnu.tar.gz.sha256) | 112 B | `native/linux/arm64/glibc` |
+| [rumdl-v0.4.5-aarch64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-unknown-linux-musl.tar.gz) | 9.7 MiB | `native/linux/arm64/musl` |
+| [rumdl-v0.4.5-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-aarch64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/arm64/musl` |
+| [rumdl-v0.4.5-x86_64-apple-darwin.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-apple-darwin.tar.gz) | 10.4 MiB | `native/darwin/x64` |
+| [rumdl-v0.4.5-x86_64-apple-darwin.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-apple-darwin.tar.gz.sha256) | 106 B | `native/darwin/x64` |
+| [rumdl-v0.4.5-x86_64-pc-windows-msvc.zip](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-pc-windows-msvc.zip) | 10.9 MiB | `native/win/x64` |
+| [rumdl-v0.4.5-x86_64-pc-windows-msvc.zip.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-pc-windows-msvc.zip.sha256) | 66 B | `native/win/x64` |
+| [rumdl-v0.4.5-x86_64-unknown-linux-gnu.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-unknown-linux-gnu.tar.gz) | 10.8 MiB | `native/linux/x64/glibc` |
+| [rumdl-v0.4.5-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-unknown-linux-gnu.tar.gz.sha256) | 111 B | `native/linux/x64/glibc` |
+| [rumdl-v0.4.5-x86_64-unknown-linux-musl.tar.gz](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-unknown-linux-musl.tar.gz) | 10.8 MiB | `native/linux/x64/musl` |
+| [rumdl-v0.4.5-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/rvben/rumdl/releases/download/v0.4.5/rumdl-v0.4.5-x86_64-unknown-linux-musl.tar.gz.sha256) | 112 B | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -82,4 +82,4 @@ Install metadata for rumdl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:38:04Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:43:18Z._
