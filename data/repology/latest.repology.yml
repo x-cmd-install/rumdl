@@ -1,50 +1,18 @@
-- repo: alt_p11
-  srcname: rumdl
-  binnames:
-    - rumdl
-    - rumdl-debuginfo
-  visiblename: rumdl
-  version: 0.2.49
-  origversion: 0.2.49-alt1
-  status: outdated
-  summary: A high-performance Markdown linter
-  maintainers:
-    - amakeenk@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Tools
-- repo: altsisyphus
-  srcname: rumdl
-  binnames:
-    - rumdl
-    - rumdl-debuginfo
-  visiblename: rumdl
-  version: 0.3.5
-  origversion: 0.3.5-alt1
-  status: outdated
-  summary: A high-performance Markdown linter
-  maintainers:
-    - amakeenk@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Tools
 - repo: arch
   subrepo: extra
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.3
-  origversion: 0.4.3-1
-  status: outdated
+  version: 0.4.5
+  origversion: 0.4.5-1
+  status: newest
   summary: Markdown Linter and Formatter written in Rust
   licenses:
     - MIT
 - repo: homebrew
   srcname: rumdl
   visiblename: rumdl
-  version: 0.4.4
+  version: 0.4.5
   origversion: null
   status: newest
   summary: Markdown Linter and Formatter written in Rust
@@ -75,9 +43,9 @@
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.3
-  origversion: 0.4.3-1
-  status: outdated
+  version: 0.4.5
+  origversion: 0.4.5-1
+  status: newest
   summary: Markdown Linter and Formatter written in Rust
   licenses:
     - MIT
@@ -93,6 +61,38 @@
     - h@nnes.dev
   licenses:
     - MIT
+- repo: alt_p11
+  srcname: rumdl
+  binnames:
+    - rumdl
+    - rumdl-debuginfo
+  visiblename: rumdl
+  version: 0.2.49
+  origversion: 0.2.49-alt1
+  status: outdated
+  summary: A high-performance Markdown linter
+  maintainers:
+    - amakeenk@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Tools
+- repo: altsisyphus
+  srcname: rumdl
+  binnames:
+    - rumdl
+    - rumdl-debuginfo
+  visiblename: rumdl
+  version: 0.4.5
+  origversion: 0.4.5-alt1
+  status: newest
+  summary: A high-performance Markdown linter
+  maintainers:
+    - amakeenk@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Tools
 - repo: nix_stable_26_05
   srcname: rumdl
   visiblename: rumdl
@@ -108,7 +108,7 @@
 - repo: nix_stable_26_11
   srcname: rumdl
   visiblename: rumdl
-  version: 0.3.5
+  version: 0.4.4
   origversion: null
   status: outdated
   summary: Markdown linter and formatter
@@ -122,7 +122,7 @@
 - repo: nix_unstable
   srcname: rumdl
   visiblename: rumdl
-  version: 0.4.2
+  version: 0.4.4
   origversion: null
   status: outdated
   summary: Markdown linter and formatter
@@ -141,8 +141,8 @@
     - rumdl-debuginfo
     - rumdl-debugsource
   visiblename: rumdl
-  version: 0.4.3
-  origversion: 0.4.3-1.1
+  version: 0.4.4
+  origversion: 0.4.4-1.1
   status: outdated
   summary: Markdown Linter written in Rust
   licenses:
@@ -177,7 +177,7 @@
   srcname: textproc/rumdl
   binname: rumdl
   visiblename: textproc/rumdl
-  version: 0.4.2
+  version: 0.4.4
   origversion: null
   status: outdated
   summary: Markdown Linter
@@ -189,7 +189,7 @@
   subrepo: main
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.4
+  version: 0.4.5
   origversion: null
   status: newest
   licenses:
@@ -198,7 +198,7 @@
   srcname: rumdl
   binname: rumdl
   visiblename: rumdl
-  version: 0.4.4
+  version: 0.4.5
   origversion: null
   status: newest
   summary: Markdown Linter and Formatter written in Rust
