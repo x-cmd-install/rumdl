@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 9942889,
       "digest": "sha256:8c2f7b8fb0803966ca4cc3e0a037bcffef89aba862a1ba8f03d72d5aeee25dca",
-      "download_count": 219,
+      "download_count": 576,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:1795a0f51ecf30eaea2b95ae0c9e397cf3d1d60ff29734e70307c9d2a3591a53",
-      "download_count": 8,
+      "download_count": 19,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10279011,
       "digest": "sha256:c5147629950087c186ad5f7f2fe983f9b468d6ba03c7813b15037c32811eeacb",
-      "download_count": 231,
+      "download_count": 502,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:67eaa2c13b86693c8b0408469ddc4c0cbe8279f3269eb3ac68c3366b301861d1",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10248656,
       "digest": "sha256:a07301e82731e438f6cec0d688b215775ba19df85acce8c867cba4c1ab75fc51",
-      "download_count": 74,
+      "download_count": 219,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:28Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-aarch64-unknown-linux-musl.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:a392f10c5905e9d7c524f151a74d6ac5dcdbc0ed277802853e1251df56e2d58d",
-      "download_count": 12,
+      "download_count": 21,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10939410,
       "digest": "sha256:3d5b1ec626aaa7c726100c6326ae473a425956d1dcb4d25555bf3713e9d5c561",
-      "download_count": 64,
+      "download_count": 141,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-apple-darwin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:b944b08227ddca9012b208e43c04aa961faecc7dd14dc1b21dd932c2ec6790b9",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-apple-darwin.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 11436669,
       "digest": "sha256:c2da1f27c39135ebc71a2922a811e9a3d86c8845d0fa84c1dce48d5d5440373e",
-      "download_count": 171,
+      "download_count": 374,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:30Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-pc-windows-msvc.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 66,
       "digest": "sha256:7eafc7a80051706f2d5212606c8932db582d536bd77e818f69a6c0579f937803",
-      "download_count": 38,
+      "download_count": 45,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-pc-windows-msvc.zip.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 11359793,
       "digest": "sha256:f591571e2916a23e4c4b6235d338e4a51b5502fd158c2831cb0dc908cc023f96",
-      "download_count": 949,
+      "download_count": 2589,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:7040aeb2791d1b30631c8d6d2f25970dc7707b3725fb2253babd57919f3b5470",
-      "download_count": 13,
+      "download_count": 27,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:26Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 11329630,
       "digest": "sha256:f660601f20a11ed80117a208ecee1d63cf8a7dae5296710353e42c15cc9c52b4",
-      "download_count": 320,
+      "download_count": 1147,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:41Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:d9484dfb6414da142bba90e0e7480430a2cd52c10b16e1c09a6527c4e0e781e4",
-      "download_count": 243,
+      "download_count": 581,
       "created_at": "2026-12-31T12:41:26Z",
       "updated_at": "2026-12-31T12:41:27Z",
       "browser_download_url": "https://github.com/rvben/rumdl/releases/download/v0.5.0/rumdl-v0.5.0-x86_64-unknown-linux-musl.tar.gz.sha256"
